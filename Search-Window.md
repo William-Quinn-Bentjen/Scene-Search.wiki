@@ -7,5 +7,5 @@ To remove a filter click the Remove button below the filter. To remove all filte
 # Searching
 Once all the filters are added click the search button to search the loaded scenes. The results will be displayed in a Results Window. 
 ## Dock results window (available in Unity 2019 or newer)
-To dock the results window to the search window enable the dock results window toggle.
+If the dock window toggle was enabled the results window will be docked to the search window as a new tab. If this is not enabled the Results Window will be displayed in a new window.
 
