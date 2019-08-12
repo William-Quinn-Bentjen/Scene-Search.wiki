@@ -1,0 +1,1 @@
+Filters based on if an active Collider is touching and/or a transform is within a collider. Colliders marked as triggers can be included or excluded from the search with the trigger interaction option. 
