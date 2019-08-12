@@ -1,0 +1,20 @@
+Filters based on what components are attached to a GameObject. 
+# Settings
+## Component 
+Add a component here then click Add add the component to the filter's list of components. Above this is the list of components, to remove one click Remove on that component.
+## Setting
+Setting that determines what is included
+### Matches
+Has exactly the same number and type of components
+### Includes All
+Has all components listed but may have additional components 
+### Does Not Include Any
+Doesn't include any of the components listed
+### Includes One
+Has only one of the components listed
+### Includes One Or More
+Has one or more of the components listed
+### Does Not Include One
+Doesn't include one of the components listed
+### Does Not Include One Or More
+Doesn't include one or more of the components listed
