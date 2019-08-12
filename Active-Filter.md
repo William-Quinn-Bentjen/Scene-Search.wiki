@@ -1,4 +1,4 @@
-Filters GameObjects based on their active settings.  
+Filters GameObjects based on if the transform's active.
 ## Settings
 ### Inclusivity
 **Include** or **Exclude** results that match the search settings 
