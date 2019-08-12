@@ -5,5 +5,8 @@
   * [Active](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Active-Filter)
   * [Component](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Component-Filter)
   * [Layer](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Layer-Filter)
+  * [Overlaps](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Overlaps-Filter)
+  * [Scale](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Scale-Filter)
+  * [Tag](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Tag-Filter)
 * [Instantiating a filter](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Instantiating-A-Filter)
 * [Coding a filter](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/)
