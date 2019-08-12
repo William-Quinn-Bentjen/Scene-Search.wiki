@@ -1,4 +1,3 @@
-# Summary
 Filters GameObjects based on their active settings.  
 ## Settings
 ### Inclusivity
