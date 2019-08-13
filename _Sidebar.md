@@ -9,4 +9,4 @@
   * [Scale](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Scale-Filter)
   * [Tag](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Tag-Filter)
 * [Instantiating a filter](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/Instantiating-A-Filter)
-* [Coding a filter](https://github.com/William-Quinn-Bentjen/Scene-Search/wiki/)
+* [Coding a filter](Creating-A-Filter-Class)
