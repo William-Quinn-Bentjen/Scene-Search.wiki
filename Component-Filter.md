@@ -1,5 +1,7 @@
 # Description
 Filters based on what components are attached to a GameObject. 
+
+---
 # Settings
 ## Component 
 Add a component here then click Add add the component to the filter's list of components. Above this is the list of components, to remove one click Remove on that component.
