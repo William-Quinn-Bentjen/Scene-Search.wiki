@@ -1,3 +1,5 @@
+# Description
+
 Filter groups are a type of filter that holds other filters. When the filter function is called they call the filter function of all the filters in the group. They have the built in functionality to
 * Add or remove filters.
 * Add or remove groups.
