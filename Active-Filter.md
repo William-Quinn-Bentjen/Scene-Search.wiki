@@ -1,7 +1,10 @@
+# Description
+
 Filters GameObjects based on if the GameObject is active.
-## Settings
 
 ---
+
+# Settings
 
 ### Inclusivity
 **Include** or **Exclude** results that match the search settings 
