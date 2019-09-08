@@ -9,6 +9,6 @@ Filters based on the local or global scale of an object. The scale can either be
 The scale values that will be used for the search **Global** or **Local.**
 ## Exact or Within
 * ### Exact 
-The scale values must match **exactly.**
+    The scale values must match **exactly.**
 * ### Within
-Allows scale values to be between a minimum and maximum value on any axis. 
+    Allows scale values to be between a minimum and maximum value on any axis. 
