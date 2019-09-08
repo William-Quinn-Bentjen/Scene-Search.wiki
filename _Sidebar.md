@@ -2,6 +2,7 @@
 * [Search Window](Search-Window)
 * [Results Window](Results-Window)
 * [Standard Filters](Standard-Filters)
+  * [Filter Groups](Filter-Groups)
   * [Active](Active-Filter)
   * [Component](Component-Filter)
   * [Layer](Layer-Filter)
