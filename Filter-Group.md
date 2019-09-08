@@ -5,7 +5,7 @@ Filter groups are a type of filter that holds other filters. When the filter fun
 * Create a copy that contains references to the original filters so if one is changed they both are 
 * Create a "Deep" copy that copies values from the original filters instead of referencing them so if the original is changed the copy keeps the values.
 ---
-Scripting reference
+# Scripting Reference
 
 ---
 
