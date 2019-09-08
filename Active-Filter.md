@@ -14,8 +14,6 @@ Filters GameObjects based on if the GameObject is active.
 ### Active
 Should the result be active or inactive?
 
----
-
 ### Active In
 Check if active **In Hierarchy** or **Self**
 
