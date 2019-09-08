@@ -1,6 +1,9 @@
+# Description 
 Filters based on the tag of a GameObject.
-## Settings
-### Inclusivity
+
+---
+# Settings
+## Inclusivity
 **Include** or **Exclude** results that match the search settings 
-### Tag
+## Tag
 Tag to search against
