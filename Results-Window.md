@@ -1,6 +1,6 @@
 # Understanding the Results Window
 ## Display Search filters
-The filters that were used in the search can be shown in the results window by enabling the display search filters toggle. The filters are copped when the window is created and will retain the original search settings so once your Results Window is open you can change the settings on the original filter without changing the filters settings displayed by the Results Window.
+The filters that were used in the search can be shown in the results window by enabling the display search filters toggle. The filters are copied when the window is created and will retain the original search settings so once your Results Window is open you can change the settings on the original filter without changing the filters settings displayed by the Results Window.
 ## Selection
 Buttons to edit your selection based on which results are checked.
 ### Remove From
